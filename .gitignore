@@ -1,0 +1,9 @@
+.out
+*.out
+*.txt
+*.data
+msgqfile*
+semfile*
+*.log
+*.pid
+*.sock
